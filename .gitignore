@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Claude Code local-only settings
+.claude/settings.local.json
+
+# Skill runtime scratch (writes to /tmp/ at runtime, never in repo)
+tmp/
